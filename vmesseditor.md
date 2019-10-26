@@ -15,14 +15,28 @@ Edit a subscription file `subs.txt`
 [ 2 ] - [node/kcp6] node6.domain.ml:12738/kcp
 [ 3 ] - [node/kcp4] node.domain.ml:1933/kcp
 ==============================================================
-Enter index digit XX to edit,
-Other commands: Add(a), Delete XX(dXX), Sort by ps(s), Sort by ps desc(d),
-Save Write(w), Quit without saving(q)
+Commands need index as the arg (example: `edit 3')
+del, edit, dup
 
-Choose >>>
+Commands needs no args:
+add, sort, sortdesc, save, quit, help
+
+CMD >>>
 ```
 
-Now you can enter the index digit to edit one of the config, the script calls `vim` to open a template file with config content.
+`help` command will show text about them
+```
+* del  -  Delete an item, example: del 12
+* edit -  Edit an item in an external editor (defaultly vi, via $EDITOR env variable) will be run for the json format.
+* dup  -  Duplicate an item, with the 'ps' appended a suffix .dup
+* add  -  Input a new vmess item in to the subscribtion.
+* sort -  Sort the items by the 'ps'.
+* sortdesc -  Sort the items by the 'ps' in descedent order. (reversed order)
+* save -  Save and quit.
+* quit -  Quit without saveing (same as pressing Ctrl+C). 
+```
+
+Now you can enter command `edit X` to edit the `X` config, the script calls `vim` to open a template file with config content.
 
 ```json
 {
@@ -42,7 +56,7 @@ Now you can enter the index digit to edit one of the config, the script calls `v
 
 On save and exit `:wq`, scripts parses the context and return to the main menu.
 
-Use command `w` to save and exit, now you have an updated subscribtion file.
+Use command `save` to save and exit, now you have an updated subscribtion file.
 
 OR:
 
