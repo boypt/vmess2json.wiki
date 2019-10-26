@@ -1,4 +1,4 @@
-# vmess2Json
+# vmess2json
 
 the script parses `vmess://` links into client v2ray config json. (`ss://` links also supported)
 Currently only V2rayN/NG format is supported.
