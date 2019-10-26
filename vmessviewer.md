@@ -19,7 +19,7 @@ optional arguments:
 
 # Example
 ```
-./vmessviewer.py plain 
+./vmessviewer.py mysub.txt
 [0] bb_kcp / kcp / 88.88.88.88:11332 / net:kcp/aid:8/host:/path:/tls:/type:srtp
 [1] bb_ws / ws / bb.mydomain.com:443 / net:ws/aid:4/host:/path:/ptr/tls:tls/type:none
 [2] bb6/tcp / tcp / bb6.mydomain.com:8443 / net:tcp/aid:8/host:/path:/tls:tls/type:none
